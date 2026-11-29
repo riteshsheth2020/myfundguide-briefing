@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morning Market Briefing — Sun, 29 Nov 2026</title>
+<style>
+:root{--bg:#f7f5ef;--card:#ffffff;--ink:#1c2420;--mut:#5d6862;--line:#e2ddd0;--acc:#1f5c45;--gold:#a8791f;
+--fav:#1e7a4c;--favbg:#e3f3ea;--cau:#b23a2e;--caubg:#fbe9e6;--neu:#a86a12;--neubg:#fbf1dc;--gry:#77807b;--grybg:#eef0ee;
+--v:#1e7a4c;--s:#8a6a10;--l:#7a4fb0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121614;--card:#1b211e;--ink:#e7ece9;--mut:#9aa59f;--line:#2c3430;--acc:#6fcfa3;--gold:#d8b25c;
+--fav:#6fd39c;--favbg:#173327;--cau:#f08a7e;--caubg:#3a1f1b;--neu:#e5b45a;--neubg:#382c15;--gry:#9aa59f;--grybg:#262d29;--v:#6fd39c;--s:#e5c45a;--l:#c39cf0}}
+:root[data-theme="dark"]{--bg:#121614;--card:#1b211e;--ink:#e7ece9;--mut:#9aa59f;--line:#2c3430;--acc:#6fcfa3;--gold:#d8b25c;
+--fav:#6fd39c;--favbg:#173327;--cau:#f08a7e;--caubg:#3a1f1b;--neu:#e5b45a;--neubg:#382c15;--gry:#9aa59f;--grybg:#262d29;--v:#6fd39c;--s:#e5c45a;--l:#c39cf0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:16px}
+header{border-bottom:3px solid var(--acc);padding:8px 0 14px;margin-bottom:16px}
+header h1{margin:0;font-size:26px;letter-spacing:-.3px}
+header .sub{color:var(--mut);font-size:13px;margin-top:4px}
+h2{font-size:18px;margin:28px 0 10px;color:var(--acc);border-left:4px solid var(--gold);padding-left:10px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.k{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--mut)}
+.big{font-size:22px;font-weight:700;margin:4px 0}
+.muted{color:var(--mut);font-size:12.5px}
+.tblw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--grybg);font-size:12px;text-transform:uppercase;letter-spacing:.4px;color:var(--mut)}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+td.src,td.thr{color:var(--mut);font-size:12px}
+tr.seg td{background:var(--grybg);font-weight:700;color:var(--acc)}
+.tg{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;border:1px solid;white-space:nowrap}
+.tg.v{color:var(--v);border-color:var(--v)}.tg.s{color:var(--s);border-color:var(--s)}.tg.l{color:var(--l);border-color:var(--l)}.tg.m{color:var(--cau);border-color:var(--cau)}
+.sc{display:inline-block;min-width:28px;text-align:center;font-weight:700;border-radius:6px;padding:1px 4px}
+.sc.p{background:var(--favbg);color:var(--fav)}.sc.n{background:var(--caubg);color:var(--cau)}.sc.z{background:var(--grybg);color:var(--mut)}.sc.g{color:var(--gry)}
+.band,.cv,.comp{display:inline-block;padding:2px 8px;border-radius:6px;font-weight:600;font-size:12.5px}
+.b-DeepValue,.b-Value{background:var(--favbg);color:var(--fav)}.b-Fair{background:var(--neubg);color:var(--neu)}.b-Expensive,.b-VeryExpensive{background:var(--caubg);color:var(--cau)}
+.comp{margin:6px 0 2px}
+.cf{background:var(--favbg);color:var(--fav)}.cc{background:var(--caubg);color:var(--cau)}.cn{background:var(--neubg);color:var(--neu)}.cg{background:var(--grybg);color:var(--gry)}
+.pend{font-size:11.5px;color:var(--l);margin-top:3px}.chg{font-size:11.5px;color:var(--acc);margin-top:3px;font-weight:600}
+.bd{font-size:11.5px;color:var(--neu);margin-top:3px}
+.bar{position:relative;height:12px;background:linear-gradient(90deg,var(--caubg) 0 33.5%,var(--neubg) 33.5% 66.5%,var(--favbg) 66.5% 100%);border-radius:6px;margin:10px 0 4px;border:1px solid var(--line)}
+.bar .dot{position:absolute;top:-4px;width:4px;height:18px;background:var(--ink);border-radius:2px}
+.bar .rng{position:absolute;top:2px;height:6px;background:var(--acc);opacity:.6;border-radius:3px}
+.scale{position:relative;height:16px;font-size:11px;color:var(--mut)}.scale span{position:absolute;transform:translateX(-50%);white-space:nowrap}.scale span:first-child{transform:none}.scale span:last-child{transform:translateX(-100%)}
+.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:9px;background:var(--grybg);color:var(--mut);margin-left:4px}
+ul{margin:6px 0 0;padding-left:18px}li{margin:3px 0}
+.note{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:12px;font-size:13px}
+.interp{border-left:3px solid var(--gold);padding:8px 12px;background:var(--card);border-radius:0 8px 8px 0;margin:8px 0;font-size:13.5px}
+.interp b{color:var(--gold)}
+footer{margin-top:28px;padding:14px 0;border-top:1px solid var(--line);font-size:12.5px;color:var(--mut)}
+a{color:var(--acc)}
+@media (max-width:560px){header h1{font-size:21px}.big{font-size:19px}th,td{padding:7px 8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Morning Market Briefing <span class="pill">Weekend edition</span></h1>
+<div class="sub">Sun, 29 Nov 2026 · no new NSE session since Fri, 27 Nov 2026 · last confirmed readings shown · prepared 06:00 IST · Ritesh Sheth CWM® · ARN-0209, AMFI REGISTERED MUTUAL FUND &amp; SIF DISTRIBUTOR</div>
+</header>
+
+<div class="note" style="margin-bottom:14px">Weekend edition: markets were shut on Sat 28 and Sun 29 Nov. The scoring engine was not re-run and no reading below has changed since the Friday 27 Nov close. Everything here is the last confirmed state, a recap of the week, and next week's calendar. The next scored briefing is Tue, 1 Dec (on Monday's close).</div>
+
+<div class="grid">
+<div class="card"><div class="k">Risk verdict (confirmed)</div><div class="big">NEUTRAL</div>
+<div class="muted">Score +0.267 · 15/15 signals · confidence High · robust · as of 27 Nov close</div>
+<div class="muted">inputs: 5 verified · 9 single-source · 1 last close</div></div>
+<div class="card"><div class="k">Nifty 50 valuation band</div><div class="big">Value</div>
+<div class="muted">P/E 20.86 = 21.0th pctl (since 31 Mar 2021) · confidence High <span class="tg v">Verified · 27 Nov</span></div></div>
+<div class="card"><div class="k">Systemic liquidity</div><div class="big">Neutral</div>
+<div class="muted">3/3 components · confidence High <span class="tg l">Last close · RBI MMO 26 Nov</span></div></div>
+<div class="card"><div class="k">Rate cycle phase</div><div class="big">Tightening</div>
+<div class="muted">3 evidence items · confidence: confirmed · repo 5.50% · MPC decision Fri 4 Dec</div></div>
+</div>
+
+<h2>What changed since 27 Nov 2026</h2>
+<div class="card">
+<ul>
+<li><b>Confirmed changes:</b> none — no session has closed since the last scored run.</li>
+<li><b>Still pending (carried over, need one more trading-day run):</b> Index – Nifty Next 50 / Midcap → Neutral; Gold / Silver ETF &amp; FoF → Neutral.</li>
+<li><b>Material deltas:</b> none today. Over the week the risk score ranged from +0.200 to +0.400; the confirmed verdict stayed NEUTRAL each day.</li>
+<li><b>Liquidity history</b> (LAF surplus, ₹ cr, newest last): −10,773 · −10,773 · −61,242 · −62,687. Negative = RBI injecting = system deficit.</li>
+</ul>
+</div>
+
+<h2>Data quality</h2>
+<div class="card">
+<p style="margin:0 0 8px">Risk coverage <b>15/15 (100%)</b> on the 27 Nov run. Engine inputs on that run: <b>14 verified · 9 single-source · 3 last close · 1 missing</b> (NDTL → ₹1 lakh cr proxy threshold). No valuation is Unclassified. All five cycles had ≥2 evidence items.</p>
+<ul>
+<li><b>Weekend:</b> all figures are as of the 27 Nov close (RBI liquidity as of 26 Nov; net durable liquidity as of 31 Oct). Nothing was re-fetched for scoring.</li>
+<li><b>Ledger:</b> read OK; not updated (weekend edition, by rule).</li>
+<li><b>Not sourced:</b> GIFT Nifty; the week's NFO list; OPEC+ outcome (meeting is today, after this briefing).</li>
+</ul>
+</div>
+
+<h2>Market snapshot · Fri, 27 Nov 2026 (last close)</h2>
+<div class="tblw"><table>
+<tr><th>Item</th><th>Close</th><th>Day</th><th>Basis</th></tr>
+<tr><td>Nifty 50</td><td class="num">25,607.20</td><td class="num">−1.07%</td><td><span class="tg v">Verified · 27 Nov</span></td></tr>
+<tr><td>Sensex</td><td class="num">83,339.26</td><td class="num">−1.17%</td><td><span class="tg s">Single source · 27 Nov</span></td></tr>
+<tr><td>Nifty Bank</td><td class="num">63,040.90</td><td class="num">−0.78%</td><td><span class="tg v">Verified · 27 Nov</span></td></tr>
+<tr><td>Nifty Midcap 150</td><td class="num">22,652.70</td><td class="num">+0.01%</td><td><span class="tg v">Verified · 27 Nov</span></td></tr>
+<tr><td>Nifty Smallcap 250</td><td class="num">17,829.90</td><td class="num">+0.53%</td><td><span class="tg v">Verified · 27 Nov</span></td></tr>
+<tr><td>India VIX</td><td class="num">16.55</td><td class="num">−1.72%</td><td><span class="tg v">Verified · 27 Nov</span></td></tr>
+<tr><td>FII / DII net cash (27 Nov)</td><td class="num">+₹1,634 cr / −₹556 cr</td><td class="num">5-day +₹27,938 / +₹1,473 cr</td><td><span class="tg s">Single source · 27 Nov</span></td></tr>
+<tr><td>USD/INR</td><td class="num">92.98</td><td class="num">−60 paise (rupee weaker)</td><td><span class="tg v">Verified · 27 Nov</span></td></tr>
+<tr><td>India 10Y G-Sec</td><td class="num">7.265%</td><td class="num">+2.9 bps</td><td><span class="tg s">Single source · 27 Nov</span></td></tr>
+<tr><td>Brent (settle)</td><td class="num">$95.44</td><td class="num">−1.2%</td><td><span class="tg v">Verified · 27 Nov</span></td></tr>
+<tr><td>Gold spot ($/oz)</td><td class="num">3,653.53</td><td class="num">+2.43%</td><td><span class="tg s">Single source · 27 Nov</span></td></tr>
+<tr><td>GIFT Nifty</td><td class="num">—</td><td class="num">—</td><td><span class="tg m">Missing</span></td></tr>
+</table></div>
+
+<h2>The week in review · 23–27 Nov 2026</h2>
+<div class="card">
+<ul>
+<li>Nifty 50: 25,800.60 (20 Nov) → 25,607.20 (27 Nov) = <b>−0.75%</b> over four sessions (24 Nov was an NSE holiday). Friday's −1.07% was led by IT, NBFC, auto and financials; Midcap 150 was flat and Smallcap 250 +0.53% that day.</li>
+<li>FIIs net bought in cash on every session of the week (NSE provisional): +₹5,673 cr (23 Nov), +₹4,479 cr (25 Nov), +₹5,843 cr (26 Nov), +₹1,634 cr (27 Nov). November to 26 Nov: FII +₹1,27,945 cr, DII −₹54,898 cr (Tapetide).</li>
+<li>Mutual funds were net sellers of equities in November so far — ₹32,740 cr per SEBI data reported on 28 Nov — the first net-selling month since April 2023 (<a href="https://www.nationpress.com/business/mutual-funds-snap-3-year-buying-streak">NationPress / NDTV Profit</a>). Single source.</li>
+<li>RBI kept injecting liquidity: Section E net injection rose from ₹10,773 cr to ₹62,687 cr between the 23 and 26 Nov releases; WACR 5.76% vs repo 5.50%.</li>
+<li>Gold hit a 15-month low of $3,445.89 on 25 Nov, then recovered to $3,653.53 by Friday. US VIX fell 26.6% on the week to 26.36 but stayed above the 22 threshold.</li>
+<li>Debt duration categories (Dynamic Bond, Medium/Long, Gilt, Target Maturity) turned Cautious on the rule set on 27 Nov, after October CPI of 6.09%.</li>
+</ul>
+</div>
+<div class="tblw" style="margin-top:10px"><table>
+<tr><th>Session</th><th>Risk verdict</th><th>Score</th><th>Nifty P/E pctl</th><th>Nifty band</th><th>Midcap</th><th>Smallcap</th><th>Liquidity</th></tr>
+<tr><td>Mon 23 Nov</td><td>NEUTRAL</td><td class="num">+0.200</td><td class="num">17.0</td><td>Value</td><td>Fair</td><td>Expensive</td><td>Neutral</td></tr><tr><td>Tue 24 Nov</td><td>NSE holiday</td><td class="num"></td><td class="num"></td><td></td><td></td><td></td><td></td></tr><tr><td>Wed 25 Nov</td><td>NEUTRAL</td><td class="num">+0.267</td><td class="num">25.5</td><td>Value</td><td>Fair</td><td>Expensive</td><td>Neutral</td></tr><tr><td>Thu 26 Nov</td><td>NEUTRAL (pending RISK-ON)</td><td class="num">+0.400</td><td class="num">26.8</td><td>Value</td><td>Fair</td><td>Expensive</td><td>Neutral</td></tr><tr><td>Fri 27 Nov</td><td>NEUTRAL (RISK-ON lapsed)</td><td class="num">+0.267</td><td class="num">21.0</td><td>Value</td><td>Fair</td><td>Expensive</td><td>Neutral</td></tr>
+</table></div>
+<div class="card" style="margin-top:10px"><div class="k">Normalized risk score, last five sessions</div><svg viewBox="0 0 520 190" width="100%" style="max-width:560px;display:block" role="img" aria-label="Risk score, last five sessions"><line x1="44" x2="486" y1="53.0" y2="53.0" stroke="var(--line)" stroke-dasharray="4 3"/><text x="40" y="57.0" font-size="10" text-anchor="end" fill="var(--mut)">+0.33</text><line x1="44" x2="486" y1="91.0" y2="91.0" stroke="var(--line)" stroke-dasharray="0"/><text x="40" y="95.0" font-size="10" text-anchor="end" fill="var(--mut)">0</text><line x1="44" x2="486" y1="128.9" y2="128.9" stroke="var(--line)" stroke-dasharray="4 3"/><text x="40" y="132.9" font-size="10" text-anchor="end" fill="var(--mut)">−0.33</text><polyline points="44.0,52.7 154.5,68.0 265.0,60.3 375.5,45.0 486.0,60.3" fill="none" stroke="var(--acc)" stroke-width="2.5"/><circle cx="44.0" cy="52.7" r="4" fill="var(--acc)"/><text x="44.0" y="43.7" font-size="11" text-anchor="middle" fill="var(--ink)">+0.333</text><text x="44.0" y="180" font-size="11" text-anchor="middle" fill="var(--mut)">20 Nov</text><circle cx="154.5" cy="68.0" r="4" fill="var(--acc)"/><text x="154.5" y="59.0" font-size="11" text-anchor="middle" fill="var(--ink)">+0.200</text><text x="154.5" y="180" font-size="11" text-anchor="middle" fill="var(--mut)">23 Nov</text><circle cx="265.0" cy="60.3" r="4" fill="var(--acc)"/><text x="265.0" y="51.3" font-size="11" text-anchor="middle" fill="var(--ink)">+0.267</text><text x="265.0" y="180" font-size="11" text-anchor="middle" fill="var(--mut)">25 Nov</text><circle cx="375.5" cy="45.0" r="4" fill="var(--acc)"/><text x="375.5" y="36.0" font-size="11" text-anchor="middle" fill="var(--ink)">+0.400</text><text x="375.5" y="180" font-size="11" text-anchor="middle" fill="var(--mut)">26 Nov</text><circle cx="486.0" cy="60.3" r="4" fill="var(--acc)"/><text x="486.0" y="51.3" font-size="11" text-anchor="middle" fill="var(--ink)">+0.267</text><text x="486.0" y="180" font-size="11" text-anchor="middle" fill="var(--mut)">27 Nov</text></svg>
+<div class="muted">Dashed lines mark the RISK-ON (+0.33) and RISK-OFF (−0.33) thresholds. Thursday's +0.400 crossed the RISK-ON line for one run and lapsed on Friday; a change needs two consecutive runs, so the confirmed verdict stayed NEUTRAL all week.</div></div>
+
+<h2>Valuation bands (NSE trailing · 27 Nov close)</h2>
+<div class="tblw"><table>
+<tr><th>Index</th><th>Metric</th><th>Value</th><th>Percentile</th><th>Band</th><th>Baseline window</th></tr>
+<tr><td rowspan="3"><b>Nifty 50</b><div class="comp b-Value">Value</div><div class="muted">conf. High</div></td><td>P/E</td><td class="num">20.86 <span class="tg v">Verified · 27 Nov</span></td><td class="num">21.0</td><td><span class="band b-Value">Value</span></td><td class="src">31 Mar 2021 → 5 Nov 2026 · n=1,389</td></tr>
+<tr><td>P/B</td><td class="num">3.14 <span class="tg v">Verified · 27 Nov</span></td><td class="num">13.1</td><td><span class="band b-Value">Value</span></td><td class="src">29 Sep 2023 → 5 Nov 2026 · n=769</td></tr>
+<tr><td>Div. yield %</td><td class="num">1.33 <span class="tg v">Verified · 27 Nov</span></td><td class="num">68.0 (exp. 32.0)</td><td><span class="band b-Fair">Fair</span><div class="bd">Borderline: Value / Fair</div></td><td class="src">31 Mar 2021 → 5 Nov 2026 · n=1,389</td></tr>
+<tr><td rowspan="3"><b>Nifty Midcap 150</b><div class="comp b-Fair">Fair</div><div class="muted">conf. High</div></td><td>P/E</td><td class="num">28.09 <span class="tg v">Verified · 27 Nov</span></td><td class="num">39.8</td><td><span class="band b-Fair">Fair</span></td><td class="src">31 Mar 2021 → 5 Nov 2026 · n=1,389</td></tr>
+<tr><td>P/B</td><td class="num">3.97 <span class="tg v">Verified · 27 Nov</span></td><td class="num">43.3</td><td><span class="band b-Fair">Fair</span></td><td class="src">same</td></tr>
+<tr><td>Div. yield %</td><td class="num">0.92 <span class="tg v">Verified · 27 Nov</span></td><td class="num">64.0 (exp. 36.0)</td><td><span class="band b-Fair">Fair</span></td><td class="src">same</td></tr>
+<tr><td rowspan="3"><b>Nifty Smallcap 250</b><div class="comp b-Expensive">Expensive</div><div class="muted">conf. High</div></td><td>P/E</td><td class="num">32.22 <span class="tg v">Verified · 27 Nov</span></td><td class="num">77.2</td><td><span class="band b-Expensive">Expensive</span></td><td class="src">31 Mar 2021 → 5 Nov 2026 · n=1,389</td></tr>
+<tr><td>P/B</td><td class="num">3.44 <span class="tg v">Verified · 27 Nov</span></td><td class="num">34.0</td><td><span class="band b-Fair">Fair</span></td><td class="src">same</td></tr>
+<tr><td>Div. yield %</td><td class="num">0.75 <span class="tg v">Verified · 27 Nov</span></td><td class="num">30.0 (exp. 70.0)</td><td><span class="band b-Expensive">Expensive</span><div class="bd">Borderline: Fair / Expensive</div></td><td class="src">same</td></tr>
+</table></div>
+<p class="muted">Percentiles are relative to the baseline window only. The 2021 start came near post-2020 highs (NSE methodology breaks on 31 Mar 2021 and, for Nifty P/B, 29 Sep 2023), so "Value" means cheap versus 2021–2026, not versus long history. DY is inverted: higher yield = cheaper.</p>
+<div class="interp"><b>What would change this view:</b> Nifty 50 moves to Fair if two of three metrics cross the 30th percentile — P/E above ~21.26 or P/B above ~3.38. Smallcap 250 needs P/E below ~31.16 or DY above 0.75% to move to Fair.</div>
+
+<h2>Liquidity</h2>
+<div class="tblw"><table>
+<tr><th>Component</th><th>Value</th><th>Score</th></tr>
+<tr><td>LAF surplus, avg of last 5 obs (₹ cr)</td><td class="num">−29,725 <span class="tg l">Last close · 26 Nov</span></td><td><span class="sc z">0</span></td></tr>
+<tr><td>Net durable liquidity (₹ cr)</td><td class="num">7,02,107 <span class="tg l">Last close · 31 Oct</span></td><td><span class="sc p">+1</span></td></tr>
+<tr><td>WACR − repo (bps)</td><td class="num">+26.0 <span class="tg l">Last close · 26 Nov</span></td><td><span class="sc n">−1</span></td></tr>
+</table></div>
+<p class="muted">State <b>Neutral</b> (sum 0) · confidence High · threshold ±₹1,00,000 cr (₹1 lakh cr proxy; NDTL unavailable) · RBI "Money Market Operations as on November 26, 2026" (prid=64052). Sign convention: RBI shows injection as (+); the engine flips it, so +₹62,687 cr injection = −₹62,687 cr surplus (a deficit).</p>
+
+<h2>Cycle clock (last confirmed)</h2>
+<div class="grid">
+<div class="card"><div class="k">Economic</div><div class="big">Expansion</div><div class="muted">3 items: Q2 FY27 GDP estimates — Finance Ministry 7.35%, Ind-Ra 7.6%, SBI Research 7.8%. Official data due Mon 30 Nov.</div></div>
+<div class="card"><div class="k">Earnings</div><div class="big">Upgrade</div><div class="muted">2 items: Nifty Q2FY27 PAT +27% YoY vs 24% est.; FY27 Nifty EPS raised 0.9% to ₹1,243 (MOFSL).</div></div>
+<div class="card"><div class="k">Rate</div><div class="big">Tightening</div><div class="muted">3 items: 25 bps hike to 5.50% on 7 Oct; stance "calibrated tightening"; SBI Research retains a December-hike call.</div></div>
+<div class="card"><div class="k">Credit</div><div class="big">Expansion</div><div class="muted">2 items: bank credit +19.26% YoY (fortnight to 31 Oct); non-food credit +19.1% YoY (30 Sep).</div></div>
+<div class="card"><div class="k">Market</div><div class="big">Mark-up</div><div class="muted">2 items: Nifty 6.7% above 200-DMA and 15.2% above its 8 Oct low; FII buying ₹1.28 lakh cr MTD.</div></div>
+</div>
+<p class="muted">Only earnings, rate and credit phases feed the Category Compass.</p>
+
+<h2>Risk scorecard (15 signals · 27 Nov close)</h2>
+<div class="card">
+<div><b>NEUTRAL</b> (confirmed) · normalized +0.267 · raw +4 of 15 · coverage 15/15 · bounds [+0.267, +0.267] · robust · confidence High</div>
+<div class="bar"><div class="rng" style="left:63.3%;width:0.8%"></div><div class="dot" style="left:63.1%"></div></div>
+<div class="scale"><span style="left:0">−1 RISK-OFF</span><span style="left:33.5%">−0.33</span><span style="left:50%">0</span><span style="left:66.5%">+0.33</span><span style="left:100%">RISK-ON +1</span></div>
+</div>
+<div class="tblw" style="margin-top:10px"><table>
+<tr><th>Signal</th><th>Value</th><th>Basis</th><th>Rule</th><th>Score</th><th>Source</th></tr>
+<tr><td>India VIX (level)</td><td class="num">16.55</td><td><span class="tg v">Verified · 27 Nov</span></td><td class="thr">&lt;13 → +1 · &gt;18 → −1</td><td><span class="sc z">0</span></td><td class="src">NSE index close file</td></tr><tr><td>Nifty vs 50-DMA (%)</td><td class="num">+8.23%</td><td><span class="tg v">Verified · 27 Nov</span></td><td class="thr">&gt;+1% → +1 · &lt;−1% → −1</td><td><span class="sc p">+1</span></td><td class="src">Computed from NSE closes: SMA50 23,660.17 vs 25,607.20</td></tr><tr><td>Nifty vs 200-DMA (%)</td><td class="num">+6.68%</td><td><span class="tg v">Verified · 27 Nov</span></td><td class="thr">&gt;+2% → +1 · &lt;−2% → −1</td><td><span class="sc p">+1</span></td><td class="src">Computed from NSE closes: SMA200 24,003.32</td></tr><tr><td>FII net cash, 5 sessions (₹ cr)</td><td class="num">+27,938</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&gt;+5,000 → +1 · &lt;−5,000 → −1</td><td><span class="sc p">+1</span></td><td class="src">NSE provisional via Tapetide / InvestSights</td></tr><tr><td>DII net cash, 5 sessions (₹ cr)</td><td class="num">+1,473</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&gt;+10,000 → +1 · &lt;0 → −1</td><td><span class="sc z">0</span></td><td class="src">NSE provisional via Tapetide / InvestSights</td></tr><tr><td>USD/INR 5-day change (%)</td><td class="num">−0.36%</td><td><span class="tg v">Verified · 27 Nov</span></td><td class="thr">&lt;−0.5% → +1 · &gt;+0.5% → −1</td><td><span class="sc z">0</span></td><td class="src">PTI: 92.98 vs 93.32 (19 Nov)</td></tr><tr><td>India 10Y yield 5-day change (bps)</td><td class="num">+0.5</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&lt;−10 → +1 · &gt;+10 → −1</td><td><span class="sc z">0</span></td><td class="src">SquawkNews 7.265% vs 7.26%</td></tr><tr><td>US VIX (level)</td><td class="num">26.36</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&lt;16 → +1 · &gt;22 → −1</td><td><span class="sc n">-1</span></td><td class="src">Wisevoter</td></tr><tr><td>DXY 5-day change (%)</td><td class="num">+0.10%</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&lt;−1% → +1 · &gt;+1% → −1</td><td><span class="sc z">0</span></td><td class="src">Wisevoter 103.71 vs PTI 103.61</td></tr><tr><td>Brent 5-day change (%)</td><td class="num">+3.76%</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&lt;−5% → +1 · &gt;+5% → −1</td><td><span class="sc z">0</span></td><td class="src">Settle $95.44 vs $91.98</td></tr><tr><td>Gold ($) 5-day change (%)</td><td class="num">+0.92%</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&lt;−3% → +1 · &gt;+3% → −1</td><td><span class="sc z">0</span></td><td class="src">Longbridge $3,653.53 vs $3,620.11</td></tr><tr><td>NSE advance/decline ratio</td><td class="num">1.31</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&gt;1.5 → +1 · &lt;0.67 → −1</td><td><span class="sc z">0</span></td><td class="src">NSE bhavcopy 2,069 / 1,581</td></tr><tr><td>Global equities overnight (avg %)</td><td class="num">+1.90%</td><td><span class="tg s">Single source · 27 Nov</span></td><td class="thr">&gt;+0.5% → +1 · &lt;−0.5% → −1</td><td><span class="sc p">+1</span></td><td class="src">S&amp;P 500 +1.6%, Nikkei +2.0%, Hang Seng +2.1%</td></tr><tr><td>Systemic liquidity state</td><td class="num">Neutral</td><td><span class="tg l">Last close · 26 Nov</span></td><td class="thr">Easy +1 · Neutral 0 · Tight −1</td><td><span class="sc z">0</span></td><td class="src">RBI MMO as on 26 Nov</td></tr><tr><td>Nifty 50 composite valuation band</td><td class="num">Value</td><td><span class="tg v">Verified · 27 Nov</span></td><td class="thr">Value/Deep Value +1 · Fair 0 · Expensive −1</td><td><span class="sc p">+1</span></td><td class="src">NSE P/E, P/B, DY</td></tr>
+</table></div>
+<div class="interp"><b>Interpretation:</b> positive points come from trend (both DMAs), FII buying, Value-band valuation and global equities. US VIX at 26.36 is the only negative. <b>What would change this view:</b> RISK-ON needs ≥ +0.33 (raw +5) — one more +1, e.g. US VIX below 22 or India VIX below 13. RISK-OFF needs ≤ −0.33 (raw −5), a 9-point swing. Either needs two consecutive runs.</div>
+
+<h2>Category Compass (last confirmed · 27 Nov run)</h2>
+<div class="tblw"><table>
+<tr><th>Category</th><th>View (confirmed)</th><th>Confidence</th><th>Evidence · score · drivers</th></tr>
+<tr class="seg"><td colspan="4">Equity</td></tr><tr><td>Large Cap</td><td><span class="cv cf">Favourable</span></td><td>High</td><td class="src">4/4 · +0.75 · Nifty val +1, Risk 0, Earnings +1, FII +1</td></tr><tr><td>Mid Cap</td><td><span class="cv cg">Lean Neutral</span></td><td>Low</td><td class="src">4/4 · +0.25 · Midcap val 0, Risk 0, Earnings +1, Breadth 0</td></tr><tr><td>Small Cap</td><td><span class="cv cn">Neutral</span></td><td>Medium</td><td class="src">4/4 · +0.00 · Smallcap val −1, Risk 0, Earnings +1, Breadth 0</td></tr><tr><td>Large &amp; Mid Cap</td><td><span class="cv cf">Favourable</span></td><td>Medium</td><td class="src">4/4 · +0.50 · Nifty val +1, Midcap val 0, Risk 0, Earnings +1</td></tr><tr><td>Flexi Cap</td><td><span class="cv cf">Favourable</span></td><td>Medium</td><td class="src">4/4 · +0.50 · Nifty val +1, Midcap val 0, Risk 0, Earnings +1</td></tr><tr><td>Multi Cap</td><td><span class="cv cg">Lean Neutral</span></td><td>Low</td><td class="src">5/5 · +0.20 · Nifty +1, Midcap 0, Smallcap −1, Risk 0, Earnings +1</td></tr><tr><td>Focused</td><td><span class="cv cf">Favourable</span></td><td>Medium</td><td class="src">3/3 · +0.67 · Nifty val +1, Risk 0, Earnings +1</td></tr><tr><td>Value / Contra</td><td><span class="cv cf">Favourable</span></td><td>Medium</td><td class="src">3/3 · +0.67 · Nifty val +1, Midcap val 0, Earnings +1</td></tr><tr><td>Dividend Yield</td><td><span class="cv cg">Lean Neutral</span></td><td>Low</td><td class="src">3/3 · +0.00 · Nifty val +1, Rate −1, Risk 0</td></tr><tr><td>ELSS (3-yr lock-in)</td><td><span class="cv cf">Favourable</span></td><td>Medium</td><td class="src">4/4 · +0.50 · Nifty val +1, Midcap val 0, Risk 0, Earnings +1</td></tr><tr class="seg"><td colspan="4">Debt</td></tr><tr><td>Overnight / Liquid / Money Market</td><td><span class="cv cc">Cautious</span></td><td>Medium</td><td class="src">2/2 · −0.50 · MM carry 0, Rate −1</td></tr><tr><td>Ultra Short / Low Duration</td><td><span class="cv cg">Lean Neutral</span></td><td>Low</td><td class="src">3/3 · +0.00 · MM carry 0, Rate −1, Credit +1</td></tr><tr><td>Short Duration</td><td><span class="cv cn">Neutral</span></td><td>Medium</td><td class="src">4/4 · +0.00 · Rate −1, Curve 0, Credit +1, Liquidity 0</td></tr><tr><td>Corporate Bond / Banking &amp; PSU</td><td><span class="cv cn">Neutral</span></td><td>Medium</td><td class="src">4/4 · +0.00 · Rate −1, Curve 0, Credit +1, Liquidity 0</td></tr><tr><td>Dynamic Bond</td><td><span class="cv cc">Cautious</span></td><td>Medium</td><td class="src">4/4 · −0.50 · Rate −1, CPI −1, 10Y 0, Curve 0</td></tr><tr><td>Medium / Long Duration</td><td><span class="cv cc">Cautious</span></td><td>Medium</td><td class="src">4/4 · −0.50 · Rate −1, CPI −1, 10Y 0, Liquidity 0</td></tr><tr><td>Gilt / Gilt 10Y Constant Maturity</td><td><span class="cv cc">Cautious</span></td><td>Medium</td><td class="src">4/4 · −0.50 · Rate −1, CPI −1, 10Y 0, Liquidity 0</td></tr><tr><td>Target Maturity</td><td><span class="cv cc">Cautious</span></td><td>Medium</td><td class="src">3/3 · −0.67 · Rate −1, CPI −1, 10Y 0</td></tr><tr><td>Credit Risk</td><td><span class="cv cn">Neutral</span></td><td>Medium</td><td class="src">3/3 · +0.00 · Credit +1, Liquidity 0, Risk 0 (capped at Neutral)</td></tr><tr class="seg"><td colspan="4">Hybrid</td></tr><tr><td>Arbitrage</td><td><span class="cv cc">Cautious</span></td><td>Medium</td><td class="src">2/2 · −0.50 · MM carry 0, Rate −1</td></tr><tr><td>Balanced Advantage / DAA</td><td><span class="cv cc">Cautious</span></td><td>Medium</td><td class="src">1/1 · −0.50 · Val+risk (inv.) −0.5</td></tr><tr><td>Aggressive Hybrid</td><td><span class="cv cn">Neutral</span></td><td>Medium</td><td class="src">4/4 · +0.25 · Nifty val +1, Risk 0, Earnings +1, Rate −1</td></tr><tr><td>Conservative Hybrid</td><td><span class="cv cn">Neutral</span></td><td>Medium</td><td class="src">4/4 · −0.25 · Rate −1, CPI −1, 10Y 0, Nifty val +1</td></tr><tr><td>Equity Savings</td><td><span class="cv cg">Lean Neutral</span></td><td>Low</td><td class="src">3/3 · +0.00 · MM carry 0, Nifty val +1, Rate −1</td></tr><tr><td>Multi-Asset Allocation</td><td><span class="cv cc">Cautious</span></td><td>Medium</td><td class="src">3/3 · −0.50 · Val+risk (inv.) −0.5, Gold (inv.) 0, Rate −1</td></tr><tr class="seg"><td colspan="4">Solution Oriented</td></tr><tr><td>Retirement (5-yr lock-in)</td><td><span class="cv cn">Neutral</span></td><td>Medium</td><td class="src">4/4 · +0.25 · Nifty val +1, Risk 0, Earnings +1, Rate −1</td></tr><tr><td>Children&#x27;s (5-yr lock-in)</td><td><span class="cv cn">Neutral</span></td><td>Medium</td><td class="src">4/4 · +0.25 · Nifty val +1, Risk 0, Earnings +1, Rate −1</td></tr><tr class="seg"><td colspan="4">Others</td></tr><tr><td>Index - Nifty 50</td><td><span class="cv cf">Favourable</span></td><td>Medium</td><td class="src">3/3 · +0.67 · Nifty val +1, Risk 0, Earnings +1</td></tr><tr><td>Index - Nifty Next 50 / Midcap</td><td><span class="cv cg">Lean Neutral</span></td><td>High</td><td class="src">3/3 · +0.00 · Midcap val 0, Risk 0, Breadth 0 — <b>pending: Neutral</b> (needs 1 more run)</td></tr><tr><td>Gold / Silver ETF &amp; FoF</td><td><span class="cv cg">Lean Neutral</span></td><td>High</td><td class="src">3/3 · +0.00 · Gold (inv.) 0, DXY 0, Risk (inv.) 0 — <b>pending: Neutral</b> (needs 1 more run)</td></tr><tr><td>International FoF</td><td><span class="cv cg">Not scored</span></td><td>n/a</td><td class="src">0/0 · —</td></tr><tr><td>Sectoral / Thematic</td><td><span class="cv cg">Not scored</span></td><td>n/a</td><td class="src">0/0 · —</td></tr>
+</table></div>
+<div class="interp"><b>Core-satellite (High-confidence views only):</b> Large Cap is the only High-confidence Favourable view. For investors with a 5+ year horizon, this rule set supports large-cap exposure as the core of the equity allocation; it gives no High-confidence tilt elsewhere.</div>
+<p class="muted">Category views are general, educational and rule-based; confidence reflects how many inputs were available and whether they agree. They are not personal recommendations. Suitability depends on each investor's goals, horizon and risk profile — please consult your distributor/advisor before investing.</p>
+
+<h2>Mutual fund industry</h2>
+<div class="card"><ul>
+<li>MFs sold ₹32,740 cr of equities in November so far (SEBI data, reported 28 Nov) — first net-selling month since April 2023. In the first 13 sessions retail investors sold about ₹24,953 cr, the highest since NSE began publishing this data in Oct 2023 (<a href="https://www.nationpress.com/business/mutual-funds-snap-3-year-buying-streak">NationPress</a>). Single source.</li>
+<li>AMFI October 2026: net inflow ₹1,74,218.73 cr; equity ₹32,993.64 cr (−13.9% m/m); industry AUM ₹83.39 lakh cr; SIP ₹32,160 cr (5paisa / AMFI, as cited in the 28 Nov briefing). November data due around 10 Dec.</li>
+<li>SEBI (5 Nov 2026): MF schemes may net-settle cash-market buy/sell obligations within a settlement cycle from 1 Apr 2027 (Moneylife).</li>
+<li>NFOs for the coming week: not sourced.</li>
+</ul></div>
+
+<h2>Indian economy &amp; policy</h2>
+<div class="card"><ul>
+<li>Q2 FY27 (Jul–Sep) GDP is due Mon, 30 Nov. Mint poll of 14 economists: 7.6%, range 7.2–8.0%, vs 7.8% in Q1 (<a href="https://web.matrixnews.in/news/2bgk27iockfqi/indias-second-quarter-gdp-growth-forecast-to-ease-to-7-6-percent">Matrix News / Mint</a>). Finance Ministry estimate 7.35% (<a href="https://www.tribuneindia.com/news/business/indias-economy-estimated-to-grow-7-35-in-july-september-quarter-finance-ministry">Tribune</a>).</li>
+<li>RBI MPC meets 2–4 Dec; decision Fri, 4 Dec (morning). Repo 5.50%, SDF 5.25%, stance "calibrated tightening". RBI's own FY27 projections from October: GDP 7.1%, CPI 5.2% (<a href="https://univest.in/blogs/rbi-policy-december-2026-preview">Univest preview</a>).</li>
+<li>October CPI 6.09% (September 5.54%), above the 6% upper tolerance band.</li>
+</ul></div>
+
+<h2>Global</h2>
+<div class="card"><ul>
+<li>OPEC+ ministers meet today (Sun 29 Nov) to set 2027 output policy and new production baselines; start time not announced (<a href="https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview">Admiral Markets</a>). Brent settled $95.44 on Friday.</li>
+<li>US Friday (shortened session): S&amp;P 500 7,297.49 (+1.6%), Nasdaq +2.31%. US November jobs report listed for Fri 4 Dec (<a href="https://www.calendarx.com/events/jobs-report-november-2026">CalendarX</a>; time to confirm with BLS).</li>
+</ul></div>
+
+<h2>Personal finance</h2>
+<div class="card"><ul>
+<li>Repo-linked loan borrowers: the 4 Dec decision can change EMIs or tenure at the next reset. Note your lender's reset date.</li>
+<li>Retail and MF selling in November came while FIIs bought over ₹1 lakh cr. For SIP investors with long horizons, one month's flows say little about the outcome of a 5+ year plan.</li>
+<li>Debt-fund investors: duration categories are Cautious on this rule set. Match the fund's duration to the goal date before making changes, with your distributor.</li>
+</ul></div>
+
+<h2>Next week's watchlist (IST)</h2>
+<div class="tblw"><table>
+<tr><th>When</th><th>Event</th></tr>
+<tr><td>Sun 29 Nov</td><td>OPEC+ meeting — 2027 quotas and baselines (time not announced)</td></tr>
+<tr><td>Mon 30 Nov · 09:15–15:30</td><td>NSE session; first reaction to OPEC+ and US Friday gains</td></tr>
+<tr><td>Mon 30 Nov</td><td>MoSPI Q2 FY27 GDP (Mint poll 7.6%); time to confirm</td></tr>
+<tr><td>Tue 1 Dec</td><td>November auto sales; GST collections; HSBC India manufacturing PMI (dates by convention, to confirm)</td></tr>
+<tr><td>Wed 2 Dec</td><td>RBI 91/182/364-day T-bill auction</td></tr>
+<tr><td>Wed 2 – Fri 4 Dec</td><td>RBI MPC; decision Fri 4 Dec, morning</td></tr>
+<tr><td>Fri 4 Dec</td><td>US November jobs report (date per CalendarX)</td></tr>
+<tr><td>Daily</td><td>RBI Money Market Operations release (liquidity input)</td></tr>
+</table></div>
+
+<h2>Methodology</h2>
+<div class="card" style="font-size:13px">
+<p>Deterministic engine v1.1. Data are gathered and labelled; the engine does all scoring. No score, band or view is adjusted by hand. Weekend and holiday editions do not re-run the engine; they show the last confirmed state.</p>
+<ul>
+<li><b>Risk:</b> 15 signals, each +1/0/−1 (rules in the scorecard). Normalized = sum ÷ scored. RISK-ON ≥ +0.33, RISK-OFF ≤ −0.33. Withheld below 60% coverage; confidence Low below 80% or if bounds disagree.</li>
+<li><b>Liquidity:</b> LAF surplus (5-obs average), net durable liquidity, WACR − repo (±5 bps). Threshold 1% of NDTL, else ₹1 lakh cr. Sum ≥2 Easy, ≤−2 Tight.</li>
+<li><b>Valuation:</b> percentile vs NSE baseline (≥750 obs, single methodology). Bands at 10/30/70/90; DY inverted; borderline = within 3 pts of an edge. Nifty 50 P/E &amp; DY 31 Mar 2021–5 Nov 2026 (n=1,389); P/B 29 Sep 2023–5 Nov 2026 (n=769); Midcap 150 and Smallcap 250 31 Mar 2021–5 Nov 2026 (n=1,389).</li>
+<li><b>Cycles:</b> a phase counts only with ≥2 sourced evidence items.</li>
+<li><b>Category Compass:</b> mean of driver scores; ≥ +0.34 Favourable, ≤ −0.34 Cautious; Credit Risk capped at Neutral; Low confidence → "Lean". Every change needs two consecutive runs.</li>
+<li><b>Macro drivers:</b> CPI −1 (6.09% &gt; 4% and rising); curve 0 (10Y 7.265% − 364-day T-bill 6.6387% = 62.6 bps).</li>
+<li><b>Last-close fallback:</b> each input uses, in order, verified (official or two agreeing sources), single source, or the most recent sourced close within 5 sessions (latest release for weekly/monthly series). Values are never estimated, interpolated or rolled forward.</li>
+</ul></div>
+
+<h2>Sources</h2>
+<div class="card" style="font-size:12.5px"><ul>
+<li>Readings: Morning Briefing Ledger state of 27 Nov 2026 (NSE index close file, NSE bhavcopy breadth, RBI prid=64052, PTI, SquawkNews, Wisevoter, Reuters via APA, Longbridge, InvestSights, Tapetide — as cited in the 28 Nov briefing)</li>
+<li><a href="https://www.nationpress.com/business/mutual-funds-snap-3-year-buying-streak">NationPress — MFs sell ₹32,740 cr in November</a></li>
+<li><a href="https://web.matrixnews.in/news/2bgk27iockfqi/indias-second-quarter-gdp-growth-forecast-to-ease-to-7-6-percent">Matrix News — Q2 GDP poll 7.6%</a> · <a href="https://www.tribuneindia.com/news/business/indias-economy-estimated-to-grow-7-35-in-july-september-quarter-finance-ministry">Tribune — Finance Ministry 7.35%</a></li>
+<li><a href="https://univest.in/blogs/rbi-policy-december-2026-preview">Univest — RBI December 2026 preview</a></li>
+<li><a href="https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview">Admiral Markets — OPEC+ 29 Nov preview</a></li>
+<li><a href="https://www.calendarx.com/events/jobs-report-november-2026">CalendarX — US jobs report</a></li>
+</ul></div>
+
+<footer>
+Mutual fund investments are subject to market risks, read all scheme related documents carefully. This briefing is for information and education only and is not investment advice. Past performance may not be sustained in future.<br><br>
+Ritesh Sheth CWM® · ARN-0209, AMFI REGISTERED MUTUAL FUND &amp; SIF DISTRIBUTOR · MY FUND GUIDE Ai™ · myfundguide.com · Rule-based engine v1.1
+</footer>
+</div>
+</body>
+</html>
