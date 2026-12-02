@@ -1,199 +1,199 @@
 {
- "as_of": "2026-11-30",
- "returns_as_of": "2026-11-27",
+ "as_of": "2026-12-03",
+ "returns_as_of": "2026-12-01",
  "holdings_as_of": "2026-10-01",
  "source": "InvestSights (AMC monthly factsheets; scheme-level AUM; Sharpe and std dev computed on the Direct plan)",
  "funds": {
   "122640": {
    "aum_cr": 148429.0,
-   "sharpe_3y": 0.69,
-   "std_dev_3y": 9.95,
+   "sharpe_3y": 0.72,
+   "std_dev_3y": 10.03,
    "riskometer": "Very High"
   },
   "101762": {
    "aum_cr": 110736.0,
-   "sharpe_3y": 0.8,
-   "std_dev_3y": 12.28,
+   "sharpe_3y": 0.82,
+   "std_dev_3y": 12.33,
    "riskometer": "Very High"
   },
   "112090": {
    "aum_cr": 50146.0,
-   "sharpe_3y": 0.5,
-   "std_dev_3y": 14.72,
+   "sharpe_3y": 0.53,
+   "std_dev_3y": 14.78,
    "riskometer": "Very High"
   },
   "148989": {
    "aum_cr": 24100.0,
-   "sharpe_3y": 0.65,
-   "std_dev_3y": 14.49,
+   "sharpe_3y": 0.67,
+   "std_dev_3y": 14.54,
    "riskometer": "Very High"
   },
   "103166": {
    "aum_cr": 23018.0,
-   "sharpe_3y": 0.69,
-   "std_dev_3y": 13.49,
+   "sharpe_3y": 0.71,
+   "std_dev_3y": 13.54,
    "riskometer": "Very High"
   },
   "103215": {
    "aum_cr": 22897.0,
-   "sharpe_3y": 0.29,
-   "std_dev_3y": 12.68,
+   "sharpe_3y": 0.34,
+   "std_dev_3y": 12.76,
    "riskometer": "Very High"
   },
   "100669": {
    "aum_cr": 20438.0,
-   "sharpe_3y": 0.29,
-   "std_dev_3y": 13.19,
+   "sharpe_3y": 0.33,
+   "std_dev_3y": 13.23,
    "riskometer": "Very High"
   },
   "100520": {
    "aum_cr": 19598.0,
-   "sharpe_3y": 0.44,
-   "std_dev_3y": 13.67,
+   "sharpe_3y": 0.46,
+   "std_dev_3y": 13.71,
    "riskometer": "Very High"
   },
   "129048": {
    "aum_cr": 13940.0,
-   "sharpe_3y": 0.64,
-   "std_dev_3y": 17.07,
+   "sharpe_3y": 0.66,
+   "std_dev_3y": 17.09,
    "riskometer": "Very High"
   },
   "101922": {
    "aum_cr": 13615.0,
-   "sharpe_3y": 0.51,
-   "std_dev_3y": 13.79,
+   "sharpe_3y": 0.54,
+   "std_dev_3y": 13.86,
    "riskometer": "Very High"
   },
   "108466": {
    "aum_cr": 80962.0,
-   "sharpe_3y": 0.46,
-   "std_dev_3y": 12.94,
+   "sharpe_3y": 0.49,
+   "std_dev_3y": 12.99,
    "riskometer": "Very High"
   },
   "103504": {
    "aum_cr": 55431.0,
-   "sharpe_3y": 0.39,
-   "std_dev_3y": 12.84,
+   "sharpe_3y": 0.44,
+   "std_dev_3y": 12.93,
    "riskometer": "Very High"
   },
   "106235": {
    "aum_cr": 54225.0,
-   "sharpe_3y": 0.52,
-   "std_dev_3y": 13.86,
+   "sharpe_3y": 0.55,
+   "std_dev_3y": 13.91,
    "riskometer": "Very High"
   },
   "102000": {
    "aum_cr": 40198.0,
-   "sharpe_3y": 0.34,
-   "std_dev_3y": 13.8,
+   "sharpe_3y": 0.37,
+   "std_dev_3y": 13.84,
    "riskometer": "Very High"
   },
   "107578": {
    "aum_cr": 38729.0,
-   "sharpe_3y": 0.39,
-   "std_dev_3y": 13.59,
+   "sharpe_3y": 0.42,
+   "std_dev_3y": 13.66,
    "riskometer": "Very High"
   },
   "112277": {
    "aum_cr": 31632.0,
-   "sharpe_3y": 0.42,
-   "std_dev_3y": 13.05,
+   "sharpe_3y": 0.46,
+   "std_dev_3y": 13.12,
    "riskometer": "Very High"
   },
   "103174": {
    "aum_cr": 30094.0,
-   "sharpe_3y": 0.42,
-   "std_dev_3y": 13.29,
+   "sharpe_3y": 0.45,
+   "std_dev_3y": 13.36,
    "riskometer": "Very High"
   },
   "113221": {
    "aum_cr": 17136.0,
-   "sharpe_3y": 0.5,
-   "std_dev_3y": 13.45,
+   "sharpe_3y": 0.53,
+   "std_dev_3y": 13.52,
    "riskometer": "Very High"
   },
   "112932": {
    "aum_cr": 45275.0,
-   "sharpe_3y": 0.45,
-   "std_dev_3y": 14.8,
+   "sharpe_3y": 0.48,
+   "std_dev_3y": 14.84,
    "riskometer": "Very High"
   },
   "103024": {
    "aum_cr": 42325.0,
-   "sharpe_3y": 0.5,
-   "std_dev_3y": 13.1,
+   "sharpe_3y": 0.53,
+   "std_dev_3y": 13.14,
    "riskometer": "Very High"
   },
   "100349": {
    "aum_cr": 32706.0,
-   "sharpe_3y": 0.51,
-   "std_dev_3y": 13.56,
+   "sharpe_3y": 0.54,
+   "std_dev_3y": 13.58,
    "riskometer": "Very High"
   },
   "130496": {
    "aum_cr": 30099.0,
-   "sharpe_3y": 0.44,
-   "std_dev_3y": 15.11,
+   "sharpe_3y": 0.47,
+   "std_dev_3y": 15.15,
    "riskometer": "Very High"
   },
   "103234": {
    "aum_cr": 27373.0,
-   "sharpe_3y": 0.54,
-   "std_dev_3y": 15.2,
+   "sharpe_3y": 0.57,
+   "std_dev_3y": 15.24,
    "riskometer": "Very High"
   },
   "102920": {
    "aum_cr": 26062.0,
-   "sharpe_3y": 0.5,
-   "std_dev_3y": 15.42,
+   "sharpe_3y": 0.53,
+   "std_dev_3y": 15.47,
    "riskometer": "Very High"
   },
   "108596": {
    "aum_cr": 19777.0,
-   "sharpe_3y": 0.7,
-   "std_dev_3y": 14.4,
+   "sharpe_3y": 0.72,
+   "std_dev_3y": 14.43,
    "riskometer": "Very High"
   },
   "147701": {
    "aum_cr": 18445.0,
-   "sharpe_3y": 0.67,
-   "std_dev_3y": 19.52,
+   "sharpe_3y": 0.7,
+   "std_dev_3y": 19.55,
    "riskometer": "Very High"
   },
   "105758": {
    "aum_cr": 105143.0,
-   "sharpe_3y": 0.63,
-   "std_dev_3y": 14.98,
+   "sharpe_3y": 0.65,
+   "std_dev_3y": 14.99,
    "riskometer": "Very High"
   },
   "104908": {
    "aum_cr": 55676.0,
-   "sharpe_3y": 0.55,
-   "std_dev_3y": 16.27,
+   "sharpe_3y": 0.57,
+   "std_dev_3y": 16.29,
    "riskometer": "Very High"
   },
   "100377": {
    "aum_cr": 50751.0,
-   "sharpe_3y": 0.58,
-   "std_dev_3y": 16.75,
+   "sharpe_3y": 0.62,
+   "std_dev_3y": 16.8,
    "riskometer": "Very High"
   },
   "114564": {
    "aum_cr": 34404.0,
-   "sharpe_3y": 0.65,
-   "std_dev_3y": 14.98,
+   "sharpe_3y": 0.68,
+   "std_dev_3y": 15.04,
    "riskometer": "Very High"
   },
   "102941": {
    "aum_cr": 24354.0,
-   "sharpe_3y": 0.24,
-   "std_dev_3y": 13.55,
+   "sharpe_3y": 0.28,
+   "std_dev_3y": 13.62,
    "riskometer": "Very High"
   },
   "113177": {
    "aum_cr": 78957.0,
-   "sharpe_3y": 0.4,
-   "std_dev_3y": 16.65,
+   "sharpe_3y": 0.41,
+   "std_dev_3y": 16.67,
    "riskometer": "Very High"
   },
   "130502": {
@@ -204,373 +204,373 @@
   },
   "125494": {
    "aum_cr": 39955.0,
-   "sharpe_3y": 0.32,
-   "std_dev_3y": 14.3,
+   "sharpe_3y": 0.34,
+   "std_dev_3y": 14.31,
    "riskometer": "Very High"
   },
   "100177": {
    "aum_cr": 34069.0,
    "sharpe_3y": 0.47,
-   "std_dev_3y": 17.8,
+   "std_dev_3y": 17.81,
    "riskometer": "Very High"
   },
   "147944": {
    "aum_cr": 31103.0,
-   "sharpe_3y": 0.74,
-   "std_dev_3y": 17.46,
+   "sharpe_3y": 0.75,
+   "std_dev_3y": 17.47,
    "riskometer": "Very High"
   },
   "125350": {
    "aum_cr": 30089.0,
-   "sharpe_3y": 0.49,
-   "std_dev_3y": 15.08,
+   "sharpe_3y": 0.5,
+   "std_dev_3y": 15.1,
    "riskometer": "Very High"
   },
   "105989": {
    "aum_cr": 20221.0,
-   "sharpe_3y": 0.45,
-   "std_dev_3y": 16.92,
+   "sharpe_3y": 0.46,
+   "std_dev_3y": 16.94,
    "riskometer": "Very High"
   },
   "102875": {
    "aum_cr": 15157.0,
-   "sharpe_3y": 0.31,
-   "std_dev_3y": 15.56,
+   "sharpe_3y": 0.32,
+   "std_dev_3y": 15.57,
    "riskometer": "Very High"
   },
   "101161": {
    "aum_cr": 55587.0,
-   "sharpe_3y": 0.49,
-   "std_dev_3y": 14.59,
+   "sharpe_3y": 0.51,
+   "std_dev_3y": 14.62,
    "riskometer": "Very High"
   },
   "149886": {
    "aum_cr": 24147.0,
-   "sharpe_3y": 0.49,
-   "std_dev_3y": 13.23,
+   "sharpe_3y": 0.52,
+   "std_dev_3y": 13.25,
    "riskometer": "Very High"
   },
   "149182": {
    "aum_cr": 22095.0,
-   "sharpe_3y": 0.62,
-   "std_dev_3y": 16.13,
+   "sharpe_3y": 0.64,
+   "std_dev_3y": 16.15,
    "riskometer": "Very High"
   },
   "149366": {
    "aum_cr": 20583.0,
-   "sharpe_3y": 0.36,
-   "std_dev_3y": 15.0,
+   "sharpe_3y": 0.39,
+   "std_dev_3y": 15.03,
    "riskometer": "Very High"
   },
   "101228": {
    "aum_cr": 18769.0,
-   "sharpe_3y": 0.5,
-   "std_dev_3y": 14.35,
+   "sharpe_3y": 0.52,
+   "std_dev_3y": 14.37,
    "riskometer": "Very High"
   },
   "149382": {
    "aum_cr": 10973.0,
-   "sharpe_3y": 0.81,
-   "std_dev_3y": 15.04,
+   "sharpe_3y": 0.84,
+   "std_dev_3y": 15.09,
    "riskometer": "Very High"
   },
   "100631": {
    "aum_cr": 7717.0,
-   "sharpe_3y": 0.23,
-   "std_dev_3y": 17.12,
+   "sharpe_3y": 0.25,
+   "std_dev_3y": 17.15,
    "riskometer": "Very High"
   },
   "141224": {
    "aum_cr": 7184.0,
-   "sharpe_3y": 0.64,
-   "std_dev_3y": 16.77,
+   "sharpe_3y": 0.66,
+   "std_dev_3y": 16.81,
    "riskometer": "Very High"
   },
   "112323": {
    "aum_cr": 32592.0,
-   "sharpe_3y": 0.43,
-   "std_dev_3y": 13.56,
+   "sharpe_3y": 0.47,
+   "std_dev_3y": 13.61,
    "riskometer": "Very High"
   },
   "105628": {
    "aum_cr": 32300.0,
-   "sharpe_3y": 0.52,
-   "std_dev_3y": 13.31,
+   "sharpe_3y": 0.55,
+   "std_dev_3y": 13.33,
    "riskometer": "Very High"
   },
   "135784": {
    "aum_cr": 26373.0,
-   "sharpe_3y": 0.5,
-   "std_dev_3y": 14.25,
+   "sharpe_3y": 0.53,
+   "std_dev_3y": 14.3,
    "riskometer": "Very High"
   },
   "104772": {
    "aum_cr": 16738.0,
-   "sharpe_3y": 0.56,
-   "std_dev_3y": 14.36,
+   "sharpe_3y": 0.58,
+   "std_dev_3y": 14.41,
    "riskometer": "Very High"
   },
   "101979": {
    "aum_cr": 16095.0,
-   "sharpe_3y": 0.57,
-   "std_dev_3y": 12.72,
+   "sharpe_3y": 0.59,
+   "std_dev_3y": 12.75,
    "riskometer": "Very High"
   },
   "103196": {
    "aum_cr": 14910.0,
-   "sharpe_3y": 0.51,
-   "std_dev_3y": 14.65,
+   "sharpe_3y": 0.55,
+   "std_dev_3y": 14.7,
    "riskometer": "Very High"
   },
   "100354": {
    "aum_cr": 14292.0,
-   "sharpe_3y": 0.43,
-   "std_dev_3y": 12.96,
+   "sharpe_3y": 0.47,
+   "std_dev_3y": 13.04,
    "riskometer": "Very High"
   },
   "100175": {
    "aum_cr": 13382.0,
-   "sharpe_3y": 0.47,
-   "std_dev_3y": 16.89,
+   "sharpe_3y": 0.49,
+   "std_dev_3y": 16.91,
    "riskometer": "Very High"
   },
   "102885": {
    "aum_cr": 88036.0,
-   "sharpe_3y": 0.64,
-   "std_dev_3y": 10.02,
+   "sharpe_3y": 0.66,
+   "std_dev_3y": 10.06,
    "riskometer": "Very High"
   },
   "100356": {
    "aum_cr": 52433.0,
-   "sharpe_3y": 0.67,
-   "std_dev_3y": 10.14,
+   "sharpe_3y": 0.69,
+   "std_dev_3y": 10.19,
    "riskometer": "Very High"
   },
   "102948": {
    "aum_cr": 22521.0,
-   "sharpe_3y": 0.26,
-   "std_dev_3y": 9.82,
+   "sharpe_3y": 0.29,
+   "std_dev_3y": 9.85,
    "riskometer": "Very High"
   },
   "100081": {
    "aum_cr": 11909.0,
-   "sharpe_3y": 0.49,
-   "std_dev_3y": 9.97,
+   "sharpe_3y": 0.52,
+   "std_dev_3y": 9.99,
    "riskometer": "Very High"
   },
   "106166": {
    "aum_cr": 11371.0,
-   "sharpe_3y": 0.52,
-   "std_dev_3y": 10.83,
+   "sharpe_3y": 0.56,
+   "std_dev_3y": 10.89,
    "riskometer": "Very High"
   },
   "134815": {
    "aum_cr": 9536.0,
-   "sharpe_3y": 0.58,
-   "std_dev_3y": 10.98,
+   "sharpe_3y": 0.61,
+   "std_dev_3y": 11.02,
    "riskometer": "Very High"
   },
   "149599": {
    "aum_cr": 9147.0,
-   "sharpe_3y": 0.34,
-   "std_dev_3y": 10.27,
+   "sharpe_3y": 0.37,
+   "std_dev_3y": 10.32,
    "riskometer": "High"
   },
   "133036": {
    "aum_cr": 7812.0,
-   "sharpe_3y": 0.56,
-   "std_dev_3y": 11.94,
+   "sharpe_3y": 0.58,
+   "std_dev_3y": 11.97,
    "riskometer": "Very High"
   },
   "100119": {
    "aum_cr": 107766.0,
-   "sharpe_3y": 0.51,
-   "std_dev_3y": 10.03,
+   "sharpe_3y": 0.54,
+   "std_dev_3y": 10.06,
    "riskometer": "Very High"
   },
   "104685": {
    "aum_cr": 74555.0,
-   "sharpe_3y": 0.68,
-   "std_dev_3y": 7.38,
+   "sharpe_3y": 0.7,
+   "std_dev_3y": 7.42,
    "riskometer": "Very High"
   },
   "149132": {
    "aum_cr": 42244.0,
-   "sharpe_3y": 0.51,
-   "std_dev_3y": 6.97,
+   "sharpe_3y": 0.54,
+   "std_dev_3y": 7.0,
    "riskometer": "Very High"
   },
   "144333": {
    "aum_cr": 16204.0,
-   "sharpe_3y": 0.49,
-   "std_dev_3y": 8.17,
+   "sharpe_3y": 0.52,
+   "std_dev_3y": 8.22,
    "riskometer": "Very High"
   },
   "112117": {
    "aum_cr": 13293.0,
-   "sharpe_3y": 0.6,
-   "std_dev_3y": 9.41,
+   "sharpe_3y": 0.63,
+   "std_dev_3y": 9.47,
    "riskometer": "Very High"
   },
   "102846": {
    "aum_cr": 9898.0,
-   "sharpe_3y": 0.59,
-   "std_dev_3y": 8.24,
+   "sharpe_3y": 0.61,
+   "std_dev_3y": 8.28,
    "riskometer": "Very High"
   },
   "131666": {
    "aum_cr": 9104.0,
-   "sharpe_3y": 0.74,
-   "std_dev_3y": 8.51,
+   "sharpe_3y": 0.77,
+   "std_dev_3y": 8.56,
    "riskometer": "Very High"
   },
   "146007": {
    "aum_cr": 8780.0,
-   "sharpe_3y": 0.33,
-   "std_dev_3y": 7.79,
+   "sharpe_3y": 0.36,
+   "std_dev_3y": 7.84,
    "riskometer": "Very High"
   },
   "101144": {
    "aum_cr": 86785.0,
-   "sharpe_3y": 0.78,
-   "std_dev_3y": 8.51,
+   "sharpe_3y": 0.8,
+   "std_dev_3y": 8.53,
    "riskometer": "Very High"
   },
   "103408": {
    "aum_cr": 20240.0,
-   "sharpe_3y": 0.83,
-   "std_dev_3y": 8.11,
+   "sharpe_3y": 0.84,
+   "std_dev_3y": 7.99,
    "riskometer": "Very High"
   },
   "148459": {
    "aum_cr": 16926.0,
-   "sharpe_3y": 1.08,
-   "std_dev_3y": 10.17,
+   "sharpe_3y": 1.09,
+   "std_dev_3y": 10.18,
    "riskometer": "Very High"
   },
   "152065": {
    "aum_cr": 12073.0,
-   "sharpe_3y": 0.84,
-   "std_dev_3y": 12.48,
+   "sharpe_3y": 0.86,
+   "std_dev_3y": 12.5,
    "riskometer": "Very High"
   },
   "152053": {
    "aum_cr": 10592.0,
-   "sharpe_3y": 1.23,
-   "std_dev_3y": 9.01,
+   "sharpe_3y": 1.25,
+   "std_dev_3y": 9.03,
    "riskometer": "Very High"
   },
   "151746": {
    "aum_cr": 8187.0,
-   "sharpe_3y": 1.69,
+   "sharpe_3y": 1.7,
    "std_dev_3y": 5.9,
    "riskometer": "High"
   },
   "111599": {
    "aum_cr": 6379.0,
-   "sharpe_3y": 0.67,
+   "sharpe_3y": 0.69,
    "std_dev_3y": 9.78,
    "riskometer": "Very High"
   },
   "101072": {
    "aum_cr": 6356.0,
-   "sharpe_3y": 1.03,
+   "sharpe_3y": 1.04,
    "std_dev_3y": 11.45,
    "riskometer": "High"
   },
   "105274": {
    "aum_cr": 84055.0,
-   "sharpe_3y": 4.89,
+   "sharpe_3y": 4.85,
    "std_dev_3y": 0.12,
    "riskometer": "Moderate"
   },
   "100868": {
    "aum_cr": 65870.0,
-   "sharpe_3y": 5.01,
+   "sharpe_3y": 4.87,
    "std_dev_3y": 0.13,
    "riskometer": "Low to Moderate"
   },
   "112210": {
    "aum_cr": 56438.0,
-   "sharpe_3y": 5.34,
+   "sharpe_3y": 5.19,
    "std_dev_3y": 0.13,
    "riskometer": "Low to Moderate"
   },
   "100047": {
    "aum_cr": 51838.0,
-   "sharpe_3y": 5.2,
+   "sharpe_3y": 5.14,
    "std_dev_3y": 0.13,
    "riskometer": "Moderately High"
   },
   "100835": {
    "aum_cr": 42746.0,
-   "sharpe_3y": 4.96,
+   "sharpe_3y": 4.8,
    "std_dev_3y": 0.15,
    "riskometer": "Moderate"
   },
   "100851": {
    "aum_cr": 41346.0,
-   "sharpe_3y": 5.21,
+   "sharpe_3y": 5.05,
    "std_dev_3y": 0.13,
    "riskometer": "Moderate"
   },
   "102672": {
    "aum_cr": 27603.0,
-   "sharpe_3y": 5.3,
+   "sharpe_3y": 5.14,
    "std_dev_3y": 0.13,
    "riskometer": "Low to Moderate"
   },
   "103340": {
    "aum_cr": 61558.0,
-   "sharpe_3y": 4.5,
+   "sharpe_3y": 4.34,
    "std_dev_3y": 0.13,
    "riskometer": "Moderate"
   },
   "101317": {
    "aum_cr": 21467.0,
-   "sharpe_3y": 3.02,
+   "sharpe_3y": 2.99,
    "std_dev_3y": 0.43,
    "riskometer": "Moderate"
   },
   "101758": {
    "aum_cr": 19260.0,
-   "sharpe_3y": 1.26,
+   "sharpe_3y": 1.23,
    "std_dev_3y": 0.98,
    "riskometer": "Low to Moderate"
   },
   "101373": {
    "aum_cr": 17461.0,
-   "sharpe_3y": 1.0,
+   "sharpe_3y": 0.97,
    "std_dev_3y": 0.98,
    "riskometer": "Moderate"
   },
   "145040": {
    "aum_cr": 16678.0,
-   "sharpe_3y": 2.58,
+   "sharpe_3y": 2.54,
    "std_dev_3y": 0.4,
    "riskometer": "Moderate"
   },
   "115092": {
    "aum_cr": 15455.0,
-   "sharpe_3y": 3.11,
+   "sharpe_3y": 3.07,
    "std_dev_3y": 0.4,
    "riskometer": "Moderate"
   },
   "113047": {
    "aum_cr": 15081.0,
-   "sharpe_3y": 1.0,
+   "sharpe_3y": 0.98,
    "std_dev_3y": 0.96,
    "riskometer": "Moderate"
   },
   "102591": {
    "aum_cr": 14966.0,
-   "sharpe_3y": 2.62,
+   "sharpe_3y": 2.58,
    "std_dev_3y": 0.41,
    "riskometer": "Moderate"
   },
   "106227": {
    "aum_cr": 14001.0,
-   "sharpe_3y": 0.91,
+   "sharpe_3y": 0.89,
    "std_dev_3y": 0.98,
    "riskometer": "Moderate"
   }
