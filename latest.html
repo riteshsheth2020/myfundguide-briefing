@@ -1,8 +1,8 @@
 <!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Morning Market Briefing — Mon, 14 Dec 2026</title>
-<meta name="claude:search" content="A daily Indian stock market and mutual fund morning briefing. Readers see the market mood, valuation, liquidity and interest-rate readings in plain words, then fund category views, sector tilts, news and the week's watchlist. Styled like the front page of a finance newspaper with status cards and a jump menu.">
+<meta name="claude:search" content="A daily Indian stock market and mutual fund morning briefing. Readers see the market mood, valuation, liquidity and interest-rate readings in plain words, then fund category views, sector tilts, news and the week's watchlist. Clean green-and-white layout with four status cards, a colour key and a jump menu.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: a financial-desk morning note for an MFD and his clients
    IDEA the printed pre-open sheet a research desk hands out at 8 am: verdict first, evidence after
@@ -63,24 +63,25 @@ details summary{cursor:pointer;font-weight:600}
 @media(max-width:600px){table{font-size:13px}th,td{padding:5px 4px}}
 
 .hx-up{color:var(--gr)}.hx-dn{color:var(--rd)}
-/* VOICE work: a financial-paper morning page for an MFD's clients
+/* restyled to My Fund Guide brand: forest green, lime, Manrope
+   VOICE work: a financial-paper morning page for an MFD's clients
    IDEA the front page of a weekly finance paper: the verdict in plain words first, evidence below
    PICTURE four big status cards with a mood gauge, then the existing scorecard and rotation chart
    COLOUR white ground, ink #121212, red #e3120b accent, slate #2e6f8e, pale panels #e3ecf0
    TYPE Source Serif 4 headlines + Inter text
    LAYOUT summary cards across the top, two plain panels, a sticky jump menu, technical sections folded */
-:root{--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7fb6d1);--pale:light-dark(#e3ecf0,#18252c);--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e8edf0);--pan:light-dark(#eef3f5,#16232a);--rule:light-dark(#d6e0e5,#26363e)}
-body{font-family:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;line-height:1.6}
-h1,h2,.card .v{font-family:"Source Serif 4",Georgia,serif;font-weight:600}
+:root{color-scheme:light;--red:#c24a35;--slate:#1e5a4d;--pale:#d9f5e6;--bg:#ffffff;--ink:#17332d;--pan:#f4faf5;--rule:#dce7df;--mut:#4a6058;--gr:#1e7a55;--grb:#dff3e8;--rd:#c24a35;--rdb:#fbe7e2;--am:#8a6d0f;--amb:#faf1d3;--gy:#5f7069;--gyb:#eef2ef;--forest:#103b36;--lime:#d4f36a}
+body{font-family:Manrope,Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;line-height:1.6}
+h1,h2,.card .v{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:-.03em}
 .wrap{max-width:1240px;margin:0 auto}
 header.top{padding-block:clamp(20px,3vw,40px) 8px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:1px solid var(--rule)}
 .brand{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:14px}
-.tab{background:var(--red);color:#fff;font-weight:700;font-size:14px;padding:3px 10px}
+.tab{background:var(--lime);color:var(--forest);border-radius:999px;font-weight:700;font-size:14px;padding:3px 10px}
 .who{color:var(--mut);font-size:13px}
 header.top h1{font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spacing:-.02em;max-width:30ch;margin:0 0 8px}
 .dek{color:var(--mut);font-size:15px;margin:0 0 18px;max-width:none}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px}
-.card{background:var(--pan);padding:16px 18px;border-top:4px solid var(--gy)}
+.card{background:var(--pan);padding:16px 18px;border-top:4px solid var(--gy);border-radius:16px;border:1px solid var(--rule);border-top-width:5px}
 .card.gr{border-top-color:var(--gr)}.card.rd{border-top-color:var(--red)}.card.am{border-top-color:var(--am)}
 .card .k{font-size:14px;color:var(--mut);font-weight:600}
 .card .v{font-size:clamp(30px,3.6vw,40px);line-height:1.1;margin:2px 0 6px}
@@ -91,7 +92,7 @@ header.top h1{font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spacing:-
 .gauge span:nth-of-type(2){text-align:center}.gauge span:nth-of-type(3){text-align:right}
 .gauge i{position:absolute;top:-4px;width:4px;height:16px;background:var(--ink);transform:translateX(-2px)}
 .two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:12px;margin-top:12px}
-.panel{border:1px solid var(--rule);padding:14px 18px}
+.panel{border:1px solid var(--rule);padding:14px 18px;border-radius:16px}
 .panel h3{font-size:18px;margin:0 0 8px}
 ol.big{margin:0;padding-left:22px}ol.big li{margin:0 0 8px}
 .lbl{font-size:13px;font-weight:700;margin:8px 0 4px}.lbl.gr{color:var(--gr)}.lbl.am{color:var(--am)}
@@ -100,22 +101,24 @@ ol.big{margin:0;padding-left:22px}ol.big li{margin:0 0 8px}
 nav.jump{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 nav.jump .wrap{display:flex;gap:4px 18px;overflow-x:auto;white-space:nowrap;padding-block:10px;scrollbar-width:none}
 nav.jump a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
-nav.jump a:hover{color:var(--red)}
+nav.jump a{background:var(--pan);border:1px solid var(--rule);border-radius:999px;padding:4px 12px}nav.jump a:hover{background:var(--pale)}
 section{border-top:0}
 section.band{border-top:1px solid var(--rule);scroll-margin-top:48px}
 .band h2{font-size:clamp(24px,2.8vw,32px);letter-spacing:-.015em;margin:0 0 4px}
 p.lead,span.lead{color:var(--slate);font-size:16px;margin:0 0 14px;display:block}
-.band h3{font-family:"Source Serif 4",Georgia,serif;font-size:20px}
+.band h3{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:19px}
 .note{border-left:3px solid var(--slate);background:var(--pale)}
 th{border-bottom:1px solid var(--ink);font-size:13px}
 td{padding:8px}
 tr:hover td{background:color-mix(in srgb,var(--pale) 60%,transparent)}
-.scroll{border:1px solid var(--rule)}
+.scroll{border:1px solid var(--rule);border-radius:12px}
 section.fold{background:var(--pan)}
+.card .v{font-size:clamp(28px,3.4vw,38px)}
+header.top{background:linear-gradient(var(--pan),#fff)}
 section.fold summary{list-style:none;cursor:pointer;display:block}
 section.fold summary::-webkit-details-marker{display:none}
 section.fold summary .lead{margin-bottom:6px}
-.more{display:inline-block;font-size:14px;font-weight:700;color:var(--red)}
+.more{display:inline-block;font-size:14px;font-weight:700;color:var(--forest);background:var(--lime);border-radius:999px;padding:3px 12px}
 .more::after{content:" ▾"}
 details[open] .more::after{content:" ▴"}
 details[open] .more{font-size:0}details[open] .more::after{font-size:14px;content:"Hide details ▴"}
