@@ -1094,9 +1094,9 @@
    "riskometer": "Very High"
   },
   "145077": {
-   "aum_cr": 7148.0,
-   "sharpe_3y": 0.61,
-   "std_dev_3y": 16.09,
+   "aum_cr": 7151.0,
+   "sharpe_3y": 0.59,
+   "std_dev_3y": 16.02,
    "riskometer": "Very High"
   },
   "105001": {
@@ -1543,9 +1543,9 @@
    "riskometer": "Very High"
   },
   "143873": {
-   "aum_cr": 6803.0,
-   "sharpe_3y": 0.94,
-   "std_dev_3y": 13.88,
+   "aum_cr": 7638.0,
+   "sharpe_3y": 0.91,
+   "std_dev_3y": 13.85,
    "riskometer": "Very High"
   },
   "152072": {
@@ -1791,9 +1791,9 @@
    "riskometer": "Very High"
   },
   "132757": {
-   "aum_cr": 4091.0,
-   "sharpe_3y": 0.45,
-   "std_dev_3y": 14.74,
+   "aum_cr": 4753.0,
+   "sharpe_3y": 0.42,
+   "std_dev_3y": 14.69,
    "riskometer": "Very High"
   },
   "133782": {
@@ -2054,9 +2054,9 @@
    "riskometer": "Very High"
   },
   "144759": {
-   "aum_cr": 5908.0,
-   "sharpe_3y": 1.89,
-   "std_dev_3y": 0.37,
+   "aum_cr": 5505.0,
+   "sharpe_3y": 2.8,
+   "std_dev_3y": 0.39,
    "riskometer": "Moderate"
   },
   "150803": {
@@ -2317,8 +2317,8 @@
    "riskometer": "Very High"
   },
   "145481": {
-   "aum_cr": 9747.0,
-   "sharpe_3y": 1.26,
+   "aum_cr": 11394.0,
+   "sharpe_3y": -0.47,
    "std_dev_3y": 0.04,
    "riskometer": "Low"
   },
@@ -2943,9 +2943,9 @@
    "riskometer": "Low to Moderate"
   },
   "150863": {
-   "aum_cr": 1464.0,
-   "sharpe_3y": 0.62,
-   "std_dev_3y": 11.04,
+   "aum_cr": 1463.0,
+   "sharpe_3y": 0.58,
+   "std_dev_3y": 11.0,
    "riskometer": "Very High"
   },
   "154214": {
@@ -3012,8 +3012,8 @@
    "riskometer": "Very High"
   },
   "112214": {
-   "aum_cr": 4637.0,
-   "sharpe_3y": 1.97,
+   "aum_cr": 4014.0,
+   "sharpe_3y": 1.29,
    "std_dev_3y": 0.5,
    "riskometer": "Low to Moderate"
   },
@@ -3162,8 +3162,8 @@
    "riskometer": "Very High"
   },
   "152794": {
-   "aum_cr": 1535.0,
-   "sharpe_3y": 0.15,
+   "aum_cr": 1510.0,
+   "sharpe_3y": 0.13,
    "riskometer": "Very High"
   },
   "111524": {
@@ -3422,9 +3422,9 @@
    "riskometer": "Very High"
   },
   "150258": {
-   "aum_cr": 1252.0,
-   "sharpe_3y": 0.43,
-   "std_dev_3y": 10.38,
+   "aum_cr": 1292.0,
+   "sharpe_3y": 0.53,
+   "std_dev_3y": 10.35,
    "riskometer": "Very High"
   },
   "150812": {
@@ -3543,9 +3543,9 @@
    "riskometer": "Very High"
   },
   "116894": {
-   "aum_cr": 2098.0,
-   "sharpe_3y": 1.11,
-   "std_dev_3y": 1.21,
+   "aum_cr": 1833.0,
+   "sharpe_3y": 0.83,
+   "std_dev_3y": 1.2,
    "riskometer": "Moderately High"
   },
   "152786": {
@@ -3889,9 +3889,9 @@
    "riskometer": "Very High"
   },
   "143904": {
-   "aum_cr": 2819.0,
-   "sharpe_3y": 0.51,
-   "std_dev_3y": 17.42,
+   "aum_cr": 2829.0,
+   "sharpe_3y": 0.48,
+   "std_dev_3y": 17.25,
    "riskometer": "Very High"
   },
   "150156": {
@@ -4176,8 +4176,8 @@
    "riskometer": "Very High"
   },
   "100265": {
-   "aum_cr": 2207.0,
-   "sharpe_3y": -0.22,
+   "aum_cr": 1859.0,
+   "sharpe_3y": -0.33,
    "std_dev_3y": 3.48,
    "riskometer": "Moderate"
   },
@@ -4321,8 +4321,8 @@
    "riskometer": "Very High"
   },
   "100528": {
-   "aum_cr": 1350.0,
-   "sharpe_3y": 0.98,
+   "aum_cr": 1327.0,
+   "sharpe_3y": 0.69,
    "std_dev_3y": 1.22,
    "riskometer": "Low to Moderate"
   },
@@ -4349,10 +4349,10 @@
    "riskometer": "Very High"
   },
   "101548": {
-   "aum_cr": 3745.0,
-   "sharpe_3y": 0.33,
-   "std_dev_3y": 0.99,
-   "riskometer": "Moderate"
+   "aum_cr": 2876.0,
+   "sharpe_3y": 0.0,
+   "std_dev_3y": 0.98,
+   "riskometer": "Low to Moderate"
   },
   "154598": {
    "aum_cr": 1922.0,
@@ -4756,8 +4756,8 @@
    "riskometer": "High"
   },
   "103159": {
-   "aum_cr": 3491.0,
-   "sharpe_3y": 1.72,
+   "aum_cr": 2584.0,
+   "sharpe_3y": 1.05,
    "std_dev_3y": 0.47,
    "riskometer": "Low to Moderate"
   },
@@ -4971,9 +4971,9 @@
    "riskometer": "Very High"
   },
   "141839": {
-   "aum_cr": 1881.0,
-   "sharpe_3y": 0.29,
-   "std_dev_3y": 13.69,
+   "aum_cr": 2004.0,
+   "sharpe_3y": 0.26,
+   "std_dev_3y": 13.65,
    "riskometer": "Very High"
   },
   "111638": {
@@ -5181,8 +5181,8 @@
    "riskometer": "Low to Moderate"
   },
   "115068": {
-   "aum_cr": 996.0,
-   "sharpe_3y": 0.54,
+   "aum_cr": 935.0,
+   "sharpe_3y": 0.48,
    "std_dev_3y": 1.94,
    "riskometer": "Moderate"
   },
@@ -5267,9 +5267,9 @@
    "riskometer": "Low to Moderate"
   },
   "150519": {
-   "aum_cr": 2219.0,
-   "sharpe_3y": 0.58,
-   "std_dev_3y": 21.14,
+   "aum_cr": 2258.0,
+   "sharpe_3y": 0.56,
+   "std_dev_3y": 21.02,
    "riskometer": "Very High"
   },
   "124233": {
@@ -5320,7 +5320,8 @@
    "riskometer": "Very High"
   },
   "153371": {
-   "aum_cr": 47.0,
+   "aum_cr": 319.0,
+   "sharpe_3y": 1.04,
    "riskometer": "Moderate"
   },
   "130309": {
@@ -5372,9 +5373,9 @@
    "riskometer": "High"
   },
   "101659": {
-   "aum_cr": 1380.0,
-   "sharpe_3y": 0.32,
-   "std_dev_3y": 13.63,
+   "aum_cr": 1851.0,
+   "sharpe_3y": 0.29,
+   "std_dev_3y": 13.59,
    "riskometer": "Very High"
   },
   "153974": {
@@ -5638,8 +5639,8 @@
    "riskometer": "Low to Moderate"
   },
   "152828": {
-   "aum_cr": 283.0,
-   "sharpe_3y": 1.82,
+   "aum_cr": 332.0,
+   "sharpe_3y": 1.81,
    "riskometer": "Low to Moderate"
   },
   "150351": {
@@ -7503,9 +7504,9 @@
    "riskometer": "Very High"
   },
   "151178": {
-   "aum_cr": 174.0,
+   "aum_cr": 146.0,
    "sharpe_3y": -0.05,
-   "std_dev_3y": 4.32,
+   "std_dev_3y": 4.31,
    "riskometer": "Moderate"
   },
   "154405": {
@@ -8548,7 +8549,7 @@
    "riskometer": "Low"
   },
   "153104": {
-   "aum_cr": 13.0,
+   "aum_cr": 34.0,
    "sharpe_3y": -0.33,
    "riskometer": "Moderate"
   },
@@ -8639,9 +8640,9 @@
    "riskometer": "Very High"
   },
   "152853": {
-   "aum_cr": 49.0,
-   "sharpe_3y": -0.17,
-   "riskometer": "Moderate"
+   "aum_cr": 29.0,
+   "sharpe_3y": -0.15,
+   "riskometer": "Low to Moderate"
   },
   "150542": {
    "aum_cr": 75.0,
