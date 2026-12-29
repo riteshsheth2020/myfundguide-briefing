@@ -9784,6 +9784,58 @@
    "aum_cr": 26.0,
    "sharpe_3y": -0.9,
    "riskometer": "Moderate"
+  },
+  "151476": {
+   "aum_cr": 8334.0,
+   "riskometer": "Very High"
+  },
+  "129310": {
+   "aum_cr": 6998.0,
+   "riskometer": "Very High"
+  },
+  "148610": {
+   "aum_cr": 5670.0,
+   "riskometer": "Very High"
+  },
+  "103026": {
+   "aum_cr": 3917.0,
+   "riskometer": "Very High"
+  },
+  "103678": {
+   "aum_cr": 2266.0,
+   "riskometer": "Very High"
+  },
+  "101738": {
+   "aum_cr": 1419.0,
+   "riskometer": "Very High"
+  },
+  "148948": {
+   "aum_cr": 1192.0,
+   "riskometer": "Very High"
+  },
+  "149697": {
+   "aum_cr": 813.0,
+   "riskometer": "Very High"
+  },
+  "152019": {
+   "aum_cr": 784.0,
+   "riskometer": "Very High"
+  },
+  "154553": {
+   "aum_cr": 564.0,
+   "riskometer": "Moderate"
+  },
+  "152807": {
+   "aum_cr": 539.0,
+   "riskometer": "Very High"
+  },
+  "154099": {
+   "aum_cr": 307.0,
+   "riskometer": "Very High"
+  },
+  "154741": {
+   "aum_cr": 1956.0,
+   "riskometer": "Very High"
   }
  }
 }

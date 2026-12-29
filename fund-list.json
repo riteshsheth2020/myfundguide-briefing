@@ -10330,5 +10330,83 @@
   "name": "JioBlackRock Nifty 8-13 yr G-Sec Index Fund",
   "amc": "Jio BlackRock",
   "category": "Index Funds (Debt)"
+ },
+ {
+  "code": 151476,
+  "name": "SBI Dividend Yield Fund",
+  "amc": "SBI",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 129310,
+  "name": "ICICI Prudential Dividend Yield Fund",
+  "amc": "ICICI Prudential",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 148610,
+  "name": "HDFC DIVIDEND YIELD FUND",
+  "amc": "HDFC",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 103026,
+  "name": "UTI - Dividend Yield Fund",
+  "amc": "UTI",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 103678,
+  "name": "Franklin India Dividend Yield Fund",
+  "amc": "Franklin Templeton",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 101738,
+  "name": "Aditya Birla Sun Life Dividend Yield Fund",
+  "amc": "Aditya Birla Sun Life",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 148948,
+  "name": "Tata Dividend Yield Fund",
+  "amc": "Tata",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 149697,
+  "name": "Sundaram Dividend Yield Fund",
+  "amc": "Sundaram",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 152019,
+  "name": "LIC MF Dividend Yield Fund",
+  "amc": "LIC",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 154553,
+  "name": "WhiteOak Capital Dividend Yield Fund",
+  "amc": "WhiteOak Capital",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 152807,
+  "name": "Baroda BNP Paribas Dividend Yield Fund",
+  "amc": "Baroda BNP Paribas",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 154099,
+  "name": "Kotak Dividend Yield Fund",
+  "amc": "Kotak",
+  "category": "Dividend Yield"
+ },
+ {
+  "code": 154741,
+  "name": "ICICI Prudential Contra Fund",
+  "amc": "ICICI Prudential",
+  "category": "Contra"
  }
 ]
